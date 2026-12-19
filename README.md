@@ -16,5 +16,8 @@ Nova skill para o AgentDIO, chamada de **Malware analysis.**
 - `README.md`, arquivo aonde fala sobre a skill. 
 - `secure-basic.md`, é um arquivo que fica na pasta `knowledge`, ele será responsável por ser a referencia do conhecimento da skill.
   
-- **Foi modificado alguns arquivos adicionando novas funções como:**
-- `persona.md`, foi modificado acrescentando
+- **Foi modificado alguns arquivos como:**
+- `persona.md`, foi acrescentando a personalidade de `especialista em segurança`, ele identificará perguntas relacionada a segurança. 
+- `AGENTS.md`, foi acrescentado no quadro de skill o `security skill`, ele identificara perguntas relacionada a malware.
+
+## ▶ 
