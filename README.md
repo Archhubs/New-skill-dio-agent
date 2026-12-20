@@ -26,3 +26,5 @@ Nova skill para o AgentDIO, chamada de **Malware analysis.**
 * [Hermes](https://hermes-agent.ai/) foi o harness escolhido, foi instalado no [VS Code](https://code.visualstudio.com/download).
 * Para executar o **hermes** basta abri um novo terminal no VS Code e digitar `hermes`.
 <img width="873" height="162" alt="hermes" src="https://github.com/user-attachments/assets/94ef76af-610b-42fa-ba58-32a9b64ad9e9" />
+
+- Você pode começa perguntando: `Quero aprender mais sobre malwares, mas não sei por onde começa.` </br >ou `Tenho suspeitas que há algum malware no meu computador, pode verificar sinais que dão índice de algum malware?`
