@@ -21,5 +21,7 @@ Nova skill para o AgentDIO, chamada de **Malware analysis.**
 - `AGENTS.md`, foi acrescentado no quadro de skill o `security skill`, ele identificara perguntas relacionada a malware.
 
 ## ▶ Start
-* Para ser utilizado o agente precisamos de um harness, esse harness vai ser o local de incorporação do agentDIO.
-* [Hermes](https://hermes-agent.ai/) foi o harness escolhido, foi instalado no [VS Code](https://code.visualstudio.com/download)
+>[!note]
+ Para ser utilizado o agente precisamos de um harness, esse harness vai ser o local de incorporação do agentDIO.
+* [Hermes](https://hermes-agent.ai/) foi o harness escolhido, foi instalado no [VS Code](https://code.visualstudio.com/download).
+* Para executar o **hermes** basta abri um novo terminal no VS Code e digitar `hermes`.
